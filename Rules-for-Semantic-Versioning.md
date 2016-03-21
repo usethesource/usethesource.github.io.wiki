@@ -20,7 +20,7 @@ We recommend the following semantic versioning conventions:
 * For prerelease meta-data use strings of the form ``alpha.1``, ``alpha.2``, ``beta.1``, ``beta.2``, ``rc.1``, ``rc.2`` and so on. Make sure that these strings are alphabetically increasing. Remove the prerelease meta-data when you actually release your software.
 * For build meta-data use a time stamp of the build, e.g., ``20160215``.
 
-During development version numbers will look like ``1.2.3-alpha2+20160215`` and after deployment ``1.2.3`` (or
+During development version numbers will look like ``1.2.3-alpha.2+20160215`` and after deployment ``1.2.3`` (or
  ``1.2.3+20160215`` but only when really needed, for instance on a site with previous releases)
 
 # Frequently asked Questions
