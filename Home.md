@@ -1,1 +1,1 @@
-Rules for Semantic Versioning at usethesource.github.io
+Home page for usethesource.github.io
