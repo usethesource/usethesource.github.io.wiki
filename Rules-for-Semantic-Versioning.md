@@ -13,9 +13,9 @@ The key idea of semantic versioning is to change version numbers based on strict
 * the PATCH version changes when a backwards-compatible bug fix has been made.
 Additional labels for pre-release and build meta-data are available as extensions to the MAJOR.MINOR.PATCH format.
 
-# Semantic Versioning for UseTheSource Developers
+# For UseTheSource Developers
 
-We recommend the following conventions:
+We recommend the following semantic versioning conventions:
 
 * For prerelease meta-data use strings of the form ``alpha.1``, ``alpha.2``, ``beta.1``, ``beta.2``, ``rc.1``, ``rc.2`` and so on. Make sure that these strings are alphabetically increasing. Remove the prerelease meta-data when you actually release your software.
 * For build meta-data use a time stamp of the build, e.g., ``20160215``.
@@ -28,8 +28,7 @@ During development version numbers will look like ``1.2.3-alpha2+20160215`` and 
 * _When do you have to change the version number?_ [TBD]
 * _Where can I find the version in the source?_ [TBD]
 
-
-# Semantic Versioning for Users
+# For UseTheSource Users
 [TBD, maybe not necessary]
 
 # Resources for Semantic Versioning
